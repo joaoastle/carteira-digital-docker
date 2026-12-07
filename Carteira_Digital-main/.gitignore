@@ -6,3 +6,6 @@ backend/bin/
 .vscode/
 .idea/
 .DS_Store
+.env
+logs-*.txt
+*.zip
