@@ -15,5 +15,4 @@ Requer as portas 80 e 8080 livres.
 - joaoastle/carteira-backend:1.0
 - joaoastle/carteira-database:1.0
 
-## Créditos
-Aplicação original desenvolvida pelo grupo de Banco de Dados: (nomes).
+
